@@ -1,0 +1,6 @@
+body { font-family: Arial; padding: 20px; background: #f4f4f4; }
+h1, h2 { text-align: center; }
+input, select, button { padding: 8px; margin: 5px; }
+button { background: #4285f4; color: white; border: none; border-radius: 5px; }
+button:hover { background: #2b6cd6; cursor: pointer; }
+#bookingList div { background: white; margin:5px; padding:8px; border-radius:5px; }

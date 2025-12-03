@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hotel Room Booking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Hotel Room Booking System</h1>
+
+<h2>Add Room</h2>
+<input type="text" id="room_number" placeholder="Room Number">
+<input type="text" id="room_type" placeholder="Room Type">
+<input type="number" id="price" placeholder="Price">
+<button onclick="addRoom()">Add Room</button>
+
+<h2>Add Guest</h2>
+<input type="text" id="guest_name" placeholder="Guest Name">
+<input type="email" id="guest_email" placeholder="Email">
+<input type="text" id="guest_phone" placeholder="Phone">
+<button onclick="addGuest()">Add Guest</button>
+
+<h2>Book Room</h2>
+<select id="guest_select"></select>
+<select id="room_select"></select>
+<input type="date" id="check_in">
+<input type="date" id="check_out">
+<button onclick="addBooking()">Book Room</button>
+
+<h2>Current Bookings</h2>
+<div id="bookingList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
